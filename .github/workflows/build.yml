@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Ekstrak proyek
-        run: unzip -q warkop-3d-siap-build-apk.zip -d src_app
+        run: unzip -q "warkop 3d.zip" -d src_app
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
